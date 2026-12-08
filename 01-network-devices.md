@@ -1,6 +1,5 @@
 # 01. Network Fundamentals: Network Devices
 
-**Date:** 6 Dec 2026
 
 **Topic:** How data flows through the internet
 
